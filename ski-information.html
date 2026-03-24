@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ski Information | AllThingsSki</title>
+    <link rel="icon" type="image/png" href="images/Screenshot_2026-03-06_132313-removebg-preview.png">
+    <style>
+        :root {
+            --bg-start: #eaf4ff;
+            --bg-end: #f9fdff;
+            --panel: rgba(255, 255, 255, 0.88);
+            --text: #1f2d3d;
+            --muted: #4e647a;
+            --accent: #2f7ebf;
+            --accent-dark: #1f5d91;
+            --border: #c8ddef;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: var(--text);
+            background: linear-gradient(150deg, var(--bg-start), var(--bg-end));
+            min-height: 100vh;
+            padding: 24px;
+        }
+
+        .page {
+            max-width: 980px;
+            margin: 0 auto;
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 12px 30px rgba(16, 44, 74, 0.12);
+        }
+
+        .top {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            width: 76px;
+            height: auto;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+        }
+
+        .intro {
+            margin-top: 10px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .cards {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+        }
+
+        .extra-card-row {
+            margin-top: 14px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px;
+        }
+
+        .empty-card {
+            width: min(100%, 720px);
+            min-height: 120px;
+            max-height: 640px;
+            overflow-y: auto;
+        }
+
+        .card h2 {
+            margin: 0 0 8px;
+            font-size: 1.05rem;
+            color: var(--accent-dark);
+        }
+
+        .card h3 {
+            margin: 14px 0 8px;
+            font-size: 0.98rem;
+            color: var(--accent-dark);
+        }
+
+        .card h4 {
+            margin: 12px 0 6px;
+            font-size: 0.92rem;
+            color: var(--accent-dark);
+        }
+
+        .card p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.5;
+        }
+
+        .card p + p {
+            margin-top: 10px;
+        }
+
+        .guide-list {
+            margin: 10px 0 0;
+            padding-left: 18px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .guide-list li + li {
+            margin-top: 8px;
+        }
+
+        .guide-subtitle {
+            font-weight: 600;
+        }
+
+        .guide-note {
+            margin-top: 10px;
+            padding: 12px;
+            background: #ddebf7;
+            border-radius: 10px;
+            color: #24394d;
+            line-height: 1.5;
+        }
+
+        .guide-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 0.94rem;
+            color: var(--muted);
+        }
+
+        .guide-table th,
+        .guide-table td {
+            border: 1px solid var(--border);
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .guide-table th {
+            background: #edf6fd;
+            color: var(--accent-dark);
+        }
+
+        .guide-checklist {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .guide-checklist li::before {
+            content: "\2610";
+            margin-right: 8px;
+            color: var(--accent-dark);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 24px;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #fff;
+            background: var(--accent);
+            transition: background 0.2s ease;
+        }
+
+        .back-link:hover {
+            background: var(--accent-dark);
+        }
+
+        .ski-bottom-image {
+            margin-top: 24px;
+            height: 180px;
+            border-radius: 16px;
+            background-image: url('images/skibackground.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <div class="top">
+            <img src="images/Screenshot_2026-03-06_132313-removebg-preview.png" alt="AllThingsSki logo" class="logo">
+            <h1>Ski Information</h1>
+        </div>
+
+        <p class="intro">
+            This page gives you a quick overview of ski categories so you can decide what to buy or rent with confidence.
+        </p>
+
+        <section class="cards" aria-label="Ski information cards">
+            <article class="card">
+                <h2>All-Mountain Skis</h2>
+                <p>Versatile skis for mixed conditions. Great if you want one ski that performs well across most resort terrain.</p>
+            </article>
+            <article class="card">
+                <h2>Carving Skis</h2>
+                <p>Narrower waist and strong edge grip. Best for groomed runs and clean, controlled turns on hardpack snow.</p>
+            </article>
+            <article class="card">
+                <h2>Powder Skis</h2>
+                <p>Wider shape with more float in deep snow. Ideal for soft, off-piste conditions and storm days.</p>
+            </article>
+            <article class="card">
+                <h2>Freestyle Skis</h2>
+                <p>Twin-tip designs focused on jumps, rails, and tricks in terrain parks and playful resort riding.</p>
+            </article>
+        </section>
+
+        <section class="extra-card-row" aria-label="Additional ski information card">
+            <article class="card empty-card">
+                <h2>Guide to Buying Skis</h2>
+                <p class="guide-subtitle">A practical overview of ski types, fit, and buying decisions for new and recreational skiers.</p>
+
+                <div class="guide-note">
+                    The best ski is not the most expensive or the most advanced. It is the ski that matches your size, ability, terrain, snow conditions, and goals.
+                </div>
+
+                <p>Buying skis is easier when you focus on a few key factors: your skill level, the terrain you ski most often, your preferred feel on snow, and whether you want a ski for learning now or growing into over the next few seasons.</p>
+
+                <h3>1. Start with your skier profile</h3>
+                <h4>Skill level</h4>
+                <p>Beginners usually benefit from skis that are forgiving, lighter, and easier to turn. Intermediate skiers often want more versatility. Advanced skiers may prefer stronger edge grip, higher speed stability, or terrain-specific designs.</p>
+
+                <h4>Terrain</h4>
+                <p>Think about where you actually ski most of the time. A ski for groomed resort runs is different from a ski meant for mixed snow, powder, moguls, or terrain park laps.</p>
+
+                <h4>Snow conditions</h4>
+                <p>Firm or icy conditions usually reward narrower skis with strong grip. Softer western snow can support slightly wider all-mountain skis. Local conditions matter more than marketing labels.</p>
+
+                <h4>Goals</h4>
+                <p>Some buyers want the easiest possible setup for learning. Others want a ski that feels manageable now but still has room to support progression.</p>
+
+                <h3>2. Understand the main ski specs</h3>
+                <h4>Ski length</h4>
+                <p>Length affects both control and stability. Shorter skis are easier to pivot and are often better for new skiers. Longer skis add support at speed and in variable snow. A common beginner starting point is roughly chin to nose height, then adjusted up or down based on weight, confidence, and athleticism.</p>
+
+                <h4>Waist width</h4>
+                <p>The waist is the narrowest part of the ski and has a big effect on feel. Narrower skis transition edge to edge more quickly and usually suit groomed runs and firm snow. Wider skis provide more float in softer snow but can feel slower to roll over for beginners.</p>
+
+                <h4>Flex</h4>
+                <p>Soft skis are generally easier and more forgiving. Stiffer skis deliver more power, grip, and stability, but they demand better technique and more input from the skier.</p>
+
+                <h4>Camber and rocker</h4>
+                <p>Camber helps with edge grip and a lively carve on firm snow. Rocker, especially in the tip, can make turn initiation easier and improve float in soft snow. Many versatile modern skis use a rocker-camber-rocker profile to balance both.</p>
+
+                <h4>Quick reference for newer skiers</h4>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Factor</th>
+                            <th>Typical beginner-friendly direction</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Length</td>
+                            <td>Shorter than an advanced ski; usually around chin to nose height</td>
+                        </tr>
+                        <tr>
+                            <td>Width</td>
+                            <td>Mostly narrow to mid-width, especially for groomed resort skiing</td>
+                        </tr>
+                        <tr>
+                            <td>Flex</td>
+                            <td>Soft to soft-medium for easier turn initiation and forgiveness</td>
+                        </tr>
+                        <tr>
+                            <td>Profile</td>
+                            <td>Some tip rocker with camber underfoot for a balanced feel</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>3. Common ski categories</h3>
+                <p>The categories below are broad buying guides rather than strict rules. Individual skis can blur the line between categories.</p>
+
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Best for</th>
+                            <th>Typical feel</th>
+                            <th>Good fit for new skiers?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Frontside / carving</td>
+                            <td>Mostly groomed resort runs and firmer snow</td>
+                            <td>Precise, quick edge-to-edge, strong grip</td>
+                            <td>Yes, especially for groomed eastern conditions</td>
+                        </tr>
+                        <tr>
+                            <td>All-mountain</td>
+                            <td>A mix of groomers and occasional softer or rougher snow</td>
+                            <td>Balanced and versatile</td>
+                            <td>Often the safest overall choice</td>
+                        </tr>
+                        <tr>
+                            <td>All-mountain wide</td>
+                            <td>Softer snow and more off-piste use</td>
+                            <td>More float, slightly slower edge change</td>
+                            <td>Sometimes, if local snow is usually soft</td>
+                        </tr>
+                        <tr>
+                            <td>Powder</td>
+                            <td>Deep soft snow</td>
+                            <td>Surfy and floaty</td>
+                            <td>Usually no; too specialized for most beginners</td>
+                        </tr>
+                        <tr>
+                            <td>Park / freestyle</td>
+                            <td>Jumps, rails, switch skiing</td>
+                            <td>Playful, twin-tip oriented</td>
+                            <td>Usually not as a first all-purpose ski</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>4. What to consider before purchasing</h3>
+                <ul class="guide-list">
+                    <li><strong>Budget:</strong> Entry-level skis can be excellent for learning. Premium skis may use lighter materials or more specialized construction, but a higher price does not automatically mean a better fit.</li>
+                    <li><strong>Bindings:</strong> Bindings must match the ski and be mounted and adjusted correctly. Many buyers choose skis with bindings included or pre-selected to simplify setup.</li>
+                    <li><strong>Boots matter just as much:</strong> Even a perfect ski will feel wrong if the boots are painful or loose. If your budget is limited, prioritize boot fit before chasing a high-end ski.</li>
+                    <li><strong>How often you ski:</strong> If you only ski a few days each season, ease of use may matter more than long-term performance ceiling. If you ski often, a slightly more supportive ski may make sense.</li>
+                    <li><strong>Where you ski:</strong> A ski that feels ideal in Ontario or the Northeast may not be the same choice you would make for frequent trips to western powder resorts.</li>
+                    <li><strong>New vs. used:</strong> Used skis can be a great value, but inspect base condition, edge damage, binding age, and whether the bindings are still serviceable.</li>
+                </ul>
+
+                <p><strong>Tip:</strong> If possible, demo a similar ski before buying. A short test can quickly tell you whether you prefer an easy, lightweight feel or something more planted and stable.</p>
+
+                <h3>5. Simple buying checklist</h3>
+                <ul class="guide-list guide-checklist">
+                    <li>Know your height, weight, and honest current ability level.</li>
+                    <li>Decide whether you mainly ski groomers, mixed terrain, or soft snow.</li>
+                    <li>Choose a ski category that matches where you ski most often.</li>
+                    <li>Pick a length that supports your skill level and confidence.</li>
+                    <li>Avoid buying a ski that is far more aggressive than you can comfortably use now.</li>
+                    <li>Factor in boots, bindings, tuning, and setup, not just ski price.</li>
+                    <li>When in doubt, choose the more forgiving option over the more demanding one.</li>
+                </ul>
+
+                <h3>6. Final takeaway</h3>
+                <p>A good ski purchase is about fit, not hype. Most new and recreational skiers do best on a forgiving frontside or all-mountain ski that matches their local conditions, preferred terrain, and progression goals. When the ski feels predictable and easy to control, you build confidence faster and enjoy more days on snow.</p>
+
+                <p>This guide is educational and not a substitute for professional boot fitting, binding adjustment, or in-person equipment advice from a ski shop.</p>
+            </article>
+        </section>
+
+        <a class="back-link" href="index.html">Back to Home</a>
+        <div class="ski-bottom-image" aria-hidden="true"></div>
+    </main>
+</body>
+</html>

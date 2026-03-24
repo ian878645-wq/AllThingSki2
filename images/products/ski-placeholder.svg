@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Ski illustration placeholder</title>
+  <desc id="desc">A bundled illustration used when a manufacturer image is unavailable.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#edf7ff" />
+      <stop offset="100%" stop-color="#d2eaff" />
+    </linearGradient>
+    <linearGradient id="ski" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f66ab" />
+      <stop offset="100%" stop-color="#15a0df" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="44" fill="url(#bg)" />
+  <circle cx="478" cy="118" r="52" fill="#ffffff" opacity="0.85" />
+  <path d="M70 438c78-22 148-34 212-34 97 0 178 20 248 58v44H70z" fill="#b7daf5" />
+  <path d="M150 118c32 14 68 22 108 22s76-8 108-22c-18 28-56 64-108 64s-90-36-108-64z" fill="#ffffff" opacity="0.88" />
+  <g transform="rotate(-24 300 300)">
+    <rect x="188" y="86" width="40" height="430" rx="20" fill="url(#ski)" />
+    <rect x="308" y="86" width="40" height="430" rx="20" fill="url(#ski)" />
+    <rect x="188" y="158" width="40" height="22" rx="11" fill="#ffffff" opacity="0.72" />
+    <rect x="308" y="242" width="40" height="22" rx="11" fill="#ffffff" opacity="0.72" />
+  </g>
+  <text x="300" y="534" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#235278">Bundled ski artwork</text>
+</svg>

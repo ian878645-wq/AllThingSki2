@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Rossignol Experience 86 Basalt Konect</title>
+  <desc id="desc">A stylized ski product poster with mountain shapes and product text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edf8ff"/>
+      <stop offset="100%" stop-color="#b6dfff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="80" fill="url(#bg)"/>
+  <circle cx="700" cy="190" r="92" fill="#ffffff" opacity="0.7"/>
+  <path d="M80 710 L300 430 L450 620 L610 360 L820 710 Z" fill="#b3d9f4"/>
+  <path d="M110 735 L315 500 L450 650 L610 420 L790 735 Z" fill="#7fb7df"/>
+  <rect x="130" y="120" width="150" height="34" rx="17" fill="#ffffff" opacity="0.9"/>
+  <text x="205" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1c6ca5">ROSSIGNOL</text>
+  <text x="130" y="255" font-family="Georgia, serif" font-size="72" font-weight="700" fill="#163755">Experience 86</text>
+  <text x="130" y="330" font-family="Georgia, serif" font-size="72" font-weight="700" fill="#163755">Basalt Konect</text>
+  <text x="130" y="405" font-family="Arial, sans-serif" font-size="28" fill="#31506b">Smooth resort versatility for progressing skiers.</text>
+  <text x="130" y="470" font-family="Arial, sans-serif" font-size="24" fill="#31506b">86 mm waist | All-mountain | Intermediate-friendly</text>
+  <rect x="130" y="535" width="280" height="68" rx="34" fill="#0d66ab"/>
+  <text x="270" y="579" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Explore full ski details</text>
+</svg>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllThingsSki</title>
+    <link rel="icon" type="image/png" href="images/Screenshot_2026-03-06_132313-removebg-preview.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+    <a class="site-wordmark" href="index.html" aria-label="AllThingsSki home">AllThingsSki</a>
+    <div class="top-section">
+        <div class="hero-shell">
+            <div class="hero-panel">
+                <span class="eyebrow">AllThingsSki ski finder</span>
+                <h1>Find skis that match how you ride.</h1>
+                <p>Search once, then head straight into the catalog to compare options, refine filters, and open detailed product pages.</p>
+
+                <form id="finder-form" class="finder-form" action="products.html" method="get">
+                    <div class="hero-search-row">
+                        <label for="search-bar" class="visually-hidden">Search skis</label>
+                        <input type="text" id="search-bar" name="q" placeholder="Search by ability, terrain, feel, or model name..." class="search-input">
+                        <button type="submit" class="primary-action hero-submit-button">Find My Skis</button>
+                    </div>
+
+                    <details id="home-filters" class="hero-filter-disclosure">
+                        <summary class="hero-filter-summary">More filters</summary>
+                        <div class="dropdowns-row">
+                            <div class="dropdown-group">
+                                <label for="dropdown1">Filter by skill</label>
+                                <select id="dropdown1" name="skillLevel" class="filter-dropdown">
+                                    <option value="">All skill levels</option>
+                                    <option value="beginner">Beginner</option>
+                                    <option value="intermediate">Intermediate</option>
+                                    <option value="advanced">Advanced</option>
+                                </select>
+                            </div>
+                            <div class="dropdown-group">
+                                <label for="dropdown2">Filter by ski type</label>
+                                <select id="dropdown2" name="skiType" class="filter-dropdown">
+                                    <option value="">All ski types</option>
+                                    <option value="all-mountain">All-mountain</option>
+                                    <option value="frontside">Frontside</option>
+                                    <option value="freeride">Freeride</option>
+                                    <option value="freestyle">Freestyle</option>
+                                    <option value="powder">Powder</option>
+                                </select>
+                            </div>
+                            <div class="dropdown-group">
+                                <label for="dropdown3">Filter by brand</label>
+                                <select id="dropdown3" name="brand" class="filter-dropdown">
+                                    <option value="">All brands</option>
+                                    <option value="K2">K2</option>
+                                    <option value="Rossignol">Rossignol</option>
+                                    <option value="Volkl">Volkl</option>
+                                </select>
+                            </div>
+                        </div>
+                    </details>
+                </form>
+
+                <div class="hero-actions" aria-label="Homepage shortcuts">
+                    <a class="secondary-link hero-action-button" href="ski-information.html">Ski basics</a>
+                    <a class="secondary-link hero-action-button" href="https://www.google.com/maps/search/ski">Find ski locations</a>
+                </div>
+
+                <p class="search-supporting-copy">Keep it simple here. The full catalog page handles live browsing, compare tools, and deeper filtering once you search.</p>
+            </div>
+        </div>
+    </div>
+
+    <main class="bottom-section">
+        <div class="content-shell">
+            <div class="section-heading">
+                <span class="eyebrow eyebrow-light">Shop by brand</span>
+                <h2>Start with the ski brands you already know or want to explore more deeply</h2>
+                <p>Each banner opens a dedicated brand catalog page, so you can browse one lineup at a time and still jump back into the full AllThingsSki catalog whenever you want.</p>
+            </div>
+
+            <section id="shop-by-brand" class="brand-banner-stack" aria-label="Browse skis by brand">
+                <a class="brand-banner brand-banner-k2" href="k2.html">
+                    <img src="https://images.pexels.com/photos/937692/pexels-photo-937692.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Skier carving a turn on a snowy slope" class="brand-banner-image">
+                    <div class="brand-banner-overlay"></div>
+                    <div class="brand-banner-copy">
+                        <span class="brand-banner-kicker">K2</span>
+                        <h3>Playful all-mountain and freeride choices with range across the whole catalog.</h3>
+                        <span class="brand-banner-cta">Browse K2 skis</span>
+                    </div>
+                </a>
+
+                <a class="brand-banner brand-banner-rossignol" href="rossignol.html">
+                    <img src="https://images.pexels.com/photos/15415172/pexels-photo-15415172.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Skier descending through alpine snow" class="brand-banner-image">
+                    <div class="brand-banner-overlay"></div>
+                    <div class="brand-banner-copy">
+                        <span class="brand-banner-kicker">Rossignol</span>
+                        <h3>Frontside-friendly and confidence-building resort skis for everyday laps.</h3>
+                        <span class="brand-banner-cta">Browse Rossignol skis</span>
+                    </div>
+                </a>
+
+                <a class="brand-banner brand-banner-volkl" href="volkl.html">
+                    <img src="https://images.pexels.com/photos/14899462/pexels-photo-14899462.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Skier riding a mountain slope in winter conditions" class="brand-banner-image">
+                    <div class="brand-banner-overlay"></div>
+                    <div class="brand-banner-copy">
+                        <span class="brand-banner-kicker">Volkl</span>
+                        <h3>Precision-oriented skis with a stronger, more directional all-mountain feel.</h3>
+                        <span class="brand-banner-cta">Browse Volkl skis</span>
+                    </div>
+                </a>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

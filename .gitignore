@@ -1,0 +1,15 @@
+node_modules/
+
+tmp-chrome*/
+
+chrome-*-dom.html
+k2-skis.html
+volkl-skis.html
+
+homepage-check.png
+homepage-v2-check.png
+homepage-v3-check.png
+product-check.png
+product-v2-check.png
+product-v3-check.png
+review-screenshot.png

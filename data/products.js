@@ -1,0 +1,1401 @@
+(function (root, factory) {
+    const products = factory();
+
+    if (typeof module === "object" && module.exports) {
+        module.exports = products;
+    }
+
+    if (root) {
+        root.ALL_THINGS_SKI_PRODUCTS = products;
+    }
+}(typeof globalThis !== "undefined" ? globalThis : this, function () {
+    const BRAND_FALLBACK_IMAGES = {
+        k2: "images/products/k2-mindbender-90c.svg",
+        rossignol: "images/products/rossignol-experience-86-basalt.svg",
+        volkl: "images/products/volkl-m7-mantra.svg"
+    };
+    const GENERIC_FALLBACK_IMAGE = "images/products/ski-placeholder.svg";
+    const products = [
+        {
+            id: "rossignol-experience-86-basalt",
+            slug: "rossignol-experience-86-basalt",
+            name: "Rossignol Experience 86 Basalt Konect",
+            brand: "Rossignol",
+            image: "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwd449e3ab/images/large/RAMFQ01_EXPERIENCE_86_BASALT_KONECT__RGB72DPI_01.jpg?sw=1200",
+            imageAlt: "Rossignol Experience 86 Basalt Konect skis from the official Rossignol product page",
+            imageSourceUrl: "https://www.rossignol.com/us-en/experience-86-basalt-konect-RAMFQ01000.html",
+            summary: "A smooth all-mountain ski with a groomer bias that still handles chopped-up resort snow well.",
+            description: "Rossignol positions the Experience 86 Basalt as a confidence-building all-resort ski with a lighter wood core, basalt damping, and a quick-engaging sidecut. It suits skiers who want dependable carving feel on piste without giving up versatility when the snow gets mixed later in the day.",
+            skillLevel: "intermediate",
+            skiType: "all-mountain",
+            terrain: "Groomers and mixed resort snow",
+            terrainTags: ["groomers", "resort", "all-mountain"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["smooth", "forgiving", "stable"],
+            matchNotes: [
+                "Confidence-building edge hold for everyday resort laps.",
+                "A strong pick when you want one ski for groomers and afternoon chop."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/experience-86-basalt-konect-RAMFQ01000.html",
+            specs: {
+                waistWidth: "86 mm",
+                profile: "All trail rocker",
+                construction: "Rectangular sidewall with basalt layers",
+                core: "Paulownia wood core",
+                idealFor: "Progressing intermediates and frontside-leaning all-mountain skiers"
+            },
+            gallery: [
+                "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwf8adb1a5/images/large/RAMFQ01_EXPERIENCE_86_BASALT_KONECT_RGB72DPI_02.jpg?sw=1200"
+            ]
+        },
+        {
+            id: "rossignol-arcade-78-xpress",
+            slug: "rossignol-arcade-78-skis-xpress",
+            name: "Rossignol Arcade 78 Skis Xpress",
+            brand: "Rossignol",
+            image: "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw4e9bf4c2/images/large/RAOFZ02_000_72DPI_01.jpg?sw=800",
+            imageAlt: "Rossignol Arcade 78 Skis Xpress from the official Rossignol product page",
+            imageSourceUrl: "https://www.rossignol.com/us-en/rossignol-arcade-78-skis-xpress-RAOFZ02000.html",
+            summary: "A narrower frontside ski built for approachable carving, progression, and confidence on groomed resort snow.",
+            description: "The Arcade 78 is the easy-entry member of Rossignol's current Arcade family. It suits skiers who want cleaner turn initiation, a frontside-friendly shape, and a calm resort ride that still leaves room to progress.",
+            skillLevel: "beginner",
+            skiType: "frontside",
+            terrain: "Groomers, frontside laps, and confidence-building resort skiing",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions", "mixed"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["forgiving", "smooth", "easy"],
+            matchNotes: [
+                "A strong fit when the rider wants an approachable frontside ski.",
+                "Useful for beginner and progression searches with a groomer bias."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/rossignol-arcade-78-skis-xpress-RAOFZ02000.html",
+            specs: {
+                waistWidth: "78 mm",
+                profile: "Frontside-oriented rocker and camber mix",
+                construction: "Accessible resort build with Xpress system",
+                core: "Wood core",
+                idealFor: "Newer skiers who want easy groomer progression"
+            },
+            gallery: [
+                "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw7493ac6a/images/large/RAOFZ02_000_72DPI_02.jpg?sw=800"
+            ]
+        },
+        {
+            id: "rossignol-arcade-80-xpress",
+            slug: "rossignol-arcade-80-skis-xpress",
+            name: "Rossignol Arcade 80 Skis Xpress",
+            brand: "Rossignol",
+            image: "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwadec03af/images/large/RAOFZ01_000_72DPI_01.jpg?sw=800",
+            imageAlt: "Rossignol Arcade 80 Skis Xpress from the official Rossignol product page",
+            imageSourceUrl: "https://www.rossignol.com/us-en/rossignol-arcade-80-skis-xpress-RAOFZ01000.html",
+            summary: "A versatile frontside-to-all-resort ski for skiers who want clean carving feel with a touch more range than the narrowest Arcade.",
+            description: "The Arcade 80 stays frontside friendly but stretches farther into all-day resort skiing than the Arcade 78. It makes sense for riders who want a confidence-building platform on piste without feeling locked into a pure beginner ski.",
+            skillLevel: "intermediate",
+            skiType: "frontside",
+            terrain: "Groomers, mixed resort snow, and all-day frontside laps",
+            terrainTags: ["groomers", "frontside", "resort", "all-mountain"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["smooth", "forgiving", "stable"],
+            matchNotes: [
+                "A strong answer for groomer and piste-heavy searches.",
+                "A good step up for skiers progressing beyond the most entry-level shapes."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/rossignol-arcade-80-skis-xpress-RAOFZ01000.html",
+            specs: {
+                waistWidth: "80 mm",
+                profile: "Frontside rocker profile",
+                construction: "Resort progression build with Xpress system",
+                core: "Wood core",
+                idealFor: "Intermediate resort skiers prioritizing easy carving"
+            },
+            gallery: [
+                "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw6fe8f1ac/images/large/RAOFZ01_000_72DPI_02.jpg?sw=800"
+            ]
+        },
+        {
+            id: "rossignol-sender-soul-92",
+            slug: "rossignol-sender-soul-92-skis",
+            name: "Rossignol Sender Soul 92 Skis",
+            brand: "Rossignol",
+            image: "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwe531fe8d/images/large/RANMN01_SENDER_SOUL_92_OPEN_RGB72DPI_01.jpg?sw=800",
+            imageAlt: "Rossignol Sender Soul 92 skis from the official Rossignol product page",
+            imageSourceUrl: "https://www.rossignol.com/us-en/rossignol-sender-soul-92-skis-RANMN01000156.html",
+            summary: "A lighter all-mountain freeride ski for skiers who want quick handling, soft-snow versatility, and a playful resort personality.",
+            description: "The Sender Soul 92 broadens the Rossignol lineup toward modern all-mountain freeride use. It suits skiers who want something looser and more creative than a frontside carver while still staying practical for everyday resort laps.",
+            skillLevel: "intermediate",
+            skiType: "freeride",
+            terrain: "Mixed resort snow, side hits, and lighter off-piste terrain",
+            terrainTags: ["all-mountain", "freeride", "resort", "off-piste"],
+            conditionTags: ["mixed", "soft-snow", "all-conditions"],
+            styleTags: ["playful", "quick", "freeride"],
+            feelTags: ["nimble", "energetic", "loose"],
+            matchNotes: [
+                "A strong fit for playful all-mountain and softer-snow searches.",
+                "A more modern, freeride-leaning answer than Rossignol's frontside skis."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/rossignol-sender-soul-92-skis-RANMN01000156.html",
+            specs: {
+                waistWidth: "92 mm",
+                profile: "All-mountain freeride rocker",
+                construction: "Light freeride build",
+                core: "Wood core",
+                idealFor: "Skiers who want quick all-mountain versatility with freeride energy"
+            },
+            gallery: [
+                "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwf70e7c45/images/large/RANMN01_SENDER_SOUL_92_OPEN_RGB72DPI_02.jpg?sw=800"
+            ]
+        },
+        {
+            id: "rossignol-sender-soul-102",
+            slug: "rossignol-sender-soul-102-skis",
+            name: "Rossignol Sender Soul 102 Skis",
+            brand: "Rossignol",
+            image: "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw9a4e6a8a/images/large/RANMR01_SENDER_SOUL_102_OPEN_RGB72DPI_01.jpg?sw=800",
+            imageAlt: "Rossignol Sender Soul 102 skis from the official Rossignol product page",
+            imageSourceUrl: "https://www.rossignol.com/us-en/rossignol-sender-soul-102-skis-RANMR01000164.html",
+            summary: "A wider freeride ski for skiers who want more float, a looser ride, and better support when soft snow becomes the focus.",
+            description: "The Sender Soul 102 pushes Rossignol deeper into the soft-snow side of all-mountain skiing. It is the stronger match when a rider wants freeride width, playful slashes, and more off-piste confidence than a narrower resort ski can offer.",
+            skillLevel: "advanced",
+            skiType: "freeride",
+            terrain: "Soft snow, chop, and freeride-focused resort terrain",
+            terrainTags: ["freeride", "off-piste", "powder", "resort"],
+            conditionTags: ["soft-snow", "mixed", "powder"],
+            styleTags: ["playful", "surfy", "freeride"],
+            feelTags: ["floaty", "loose", "energetic"],
+            matchNotes: [
+                "A strong result when someone types playful freeride or powder.",
+                "Brings more float and loose soft-snow range than the narrower Sender Soul 92."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/rossignol-sender-soul-102-skis-RANMR01000164.html",
+            specs: {
+                waistWidth: "102 mm",
+                profile: "Freeride rocker",
+                construction: "Modern freeride build",
+                core: "Wood core",
+                idealFor: "Soft-snow skiers wanting float without giving up playful response"
+            },
+            gallery: [
+                "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwa2ba5444/images/large/RANMR01_SENDER_SOUL_102_OPEN_RGB72DPI_02.jpg?sw=800"
+            ]
+        },
+        {
+            id: "rossignol-rallybird-soul-102",
+            slug: "rossignol-rallybird-soul-102-skis",
+            name: "Rossignol Rallybird Soul 102 Skis",
+            brand: "Rossignol",
+            image: "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw0a6be5f8/images/large/RANMR03_RALLYBIRD_SOUL_102_OPEN_72DPI_01.jpg?sw=800",
+            imageAlt: "Rossignol Rallybird Soul 102 skis from the official Rossignol product page",
+            imageSourceUrl: "https://www.rossignol.com/us-en/rossignol-rallybird-soul-102-skis-RANMR03000.html",
+            summary: "A freeride-focused Rossignol option with soft-snow range, a lighter personality, and a clear bias toward playful off-piste skiing.",
+            description: "The Rallybird Soul 102 adds a modern freeride shape to the Rossignol side of the catalog. It is a strong pick for skiers who want more float and a looser soft-snow feel without defaulting to the heaviest, most directional skis in the lineup.",
+            skillLevel: "advanced",
+            skiType: "freeride",
+            terrain: "Soft snow, freeride terrain, and mixed off-piste resort laps",
+            terrainTags: ["freeride", "powder", "off-piste", "resort"],
+            conditionTags: ["soft-snow", "powder", "mixed"],
+            styleTags: ["playful", "surfy", "freeride"],
+            feelTags: ["nimble", "floaty", "loose"],
+            matchNotes: [
+                "A strong match when the rider wants a playful soft-snow ski from Rossignol.",
+                "Useful for freeride searches that still want energy instead of a damp charger feel."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/rossignol-rallybird-soul-102-skis-RANMR03000.html",
+            specs: {
+                waistWidth: "102 mm",
+                profile: "Freeride rocker",
+                construction: "Playful freeride build",
+                core: "Wood core",
+                idealFor: "Skiers who want a surfier Rossignol option for soft snow and off-piste laps"
+            },
+            gallery: [
+                "https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwf51442d2/images/large/RANMR03_RALLYBIRD_SOUL_102_OPEN_72DPI_02.jpg?sw=800"
+            ]
+        },
+        {
+            id: "k2-mindbender-85",
+            slug: "k2-mindbender-85-mens-skis-2026",
+            name: "K2 Mindbender 85 Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-85_KS250946?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 85 Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-85-mens-skis-2026",
+            summary: "An approachable all-mountain ski for newer or lighter skiers who want easy turn initiation and a forgiving feel.",
+            description: "The narrowest ski in this K2-heavy catalog is aimed at progression-focused resort skiers. It is the right fit when you want something that feels intuitive on groomers, easier to steer at lower speeds, and less demanding than the stiffer titanium-backed Mindbenders.",
+            skillLevel: "beginner",
+            skiType: "all-mountain",
+            terrain: "Groomers, mellow mixed snow, and beginner resort laps",
+            terrainTags: ["groomers", "resort", "all-mountain"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["balanced", "quick"],
+            feelTags: ["forgiving", "nimble", "easy"],
+            matchNotes: [
+                "A strong beginner-friendly option if you typed beginner or easy.",
+                "Keeps the all-mountain label without feeling punishing."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-85-mens-skis-2026",
+            specs: {
+                waistWidth: "85 mm",
+                profile: "All-terrain rocker",
+                construction: "Accessible all-mountain layup",
+                core: "Wood core",
+                idealFor: "Newer skiers and smooth resort progression"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-89ti",
+            slug: "k2-mindbender-89ti-mens-skis-2026",
+            name: "K2 Mindbender 89Ti Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-89ti_KS250949?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 89Ti Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-89ti-mens-skis-2026",
+            summary: "A firmer-snow all-mountain option for skiers who want more support and edge confidence than the softer Mindbenders.",
+            description: "The 89Ti is the tighter, more frontside-oriented member of the Mindbender family. It is a smart option for strong intermediates and advanced skiers who spend most of the day on groomed terrain but still want a ski that can handle rougher resort snow without feeling nervous.",
+            skillLevel: "advanced",
+            skiType: "all-mountain",
+            terrain: "Groomers, chopped-up pistes, and frontside resort laps",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["carving", "charger", "fast"],
+            feelTags: ["stable", "damp", "precise"],
+            matchNotes: [
+                "A better fit when the rider says stable, fast, or groomers.",
+                "Brings more backbone than the softer carbon Mindbenders."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-89ti-mens-skis-2026",
+            specs: {
+                waistWidth: "89 mm",
+                profile: "All-terrain rocker",
+                construction: "Titanium-backed all-mountain build",
+                core: "Wood core",
+                idealFor: "Skiers who prioritize edge hold and composure"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-90c",
+            slug: "k2-mindbender-90c-mens-skis-2026",
+            name: "K2 Mindbender 90C Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-90c_KS250945?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 90C Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-90c-mens-skis-2026",
+            summary: "A lighter all-mountain ski with a playful personality for mixed resort days and easier edge-to-edge movement.",
+            description: "The 90C sits on the more relaxed side of the Mindbender family. It works well for skiers who want to mix groomers, bumps, and softer snow while keeping the ride maneuverable and less demanding than the titanal versions.",
+            skillLevel: "intermediate",
+            skiType: "all-mountain",
+            terrain: "Resort laps, bumps, and softer snow",
+            terrainTags: ["all-mountain", "resort", "bumps", "groomers"],
+            conditionTags: ["mixed", "soft-snow", "all-conditions"],
+            styleTags: ["playful", "quick", "balanced"],
+            feelTags: ["nimble", "energetic", "forgiving"],
+            matchNotes: [
+                "A strong match for playful, nimble, or one-ski-quiver searches.",
+                "Easy to recommend for progressing intermediates."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-90c-mens-skis-2026",
+            specs: {
+                waistWidth: "90 mm",
+                profile: "All-terrain rocker",
+                construction: "Carbon-forward all-mountain layup",
+                core: "Aspen core",
+                idealFor: "Skiers who want versatility without a heavy ride"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-96c",
+            slug: "k2-mindbender-96c-mens-skis-2026",
+            name: "K2 Mindbender 96C Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-96c_KS250944?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 96C Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-96c-mens-skis-2026",
+            summary: "A wider, softer-side all-mountain option that leans farther toward mixed conditions and softer snow.",
+            description: "The 96C gives the Mindbender line more float and looser turn feel without becoming a full powder specialist. It is a useful middle ground for skiers who like all-mountain versatility but want more soft-snow support than the narrower frontside-biased skis.",
+            skillLevel: "intermediate",
+            skiType: "all-mountain",
+            terrain: "Mixed resort snow, bumps, and softer off-piste terrain",
+            terrainTags: ["all-mountain", "resort", "off-piste", "soft-snow"],
+            conditionTags: ["mixed", "soft-snow", "powder"],
+            styleTags: ["playful", "balanced", "quick"],
+            feelTags: ["nimble", "energetic", "smooth"],
+            matchNotes: [
+                "A better fit than the 90C when the rider mentions soft snow or side hits.",
+                "Keeps things lively instead of charger-stiff."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-96c-mens-skis-2026",
+            specs: {
+                waistWidth: "96 mm",
+                profile: "All-terrain rocker",
+                construction: "Carbon all-mountain freeride build",
+                core: "Aspen core",
+                idealFor: "Skiers who want a playful all-mountain ski with more float"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-99ti",
+            slug: "k2-mindbender-99ti-mens-skis-2026",
+            name: "K2 Mindbender 99Ti Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-99ti_KS250948?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 99Ti Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-99ti-mens-skis-2026",
+            summary: "A stronger all-mountain freeride ski for skiers who want more speed, composure, and support through rough snow.",
+            description: "The 99Ti is the charger of the mid-width Mindbender group. It makes sense for confident resort skiers who want a composed platform in chop, on firmer snow, and during faster all-mountain laps rather than a loose, surfy feel.",
+            skillLevel: "advanced",
+            skiType: "freeride",
+            terrain: "Fast all-mountain laps and mixed off-piste snow",
+            terrainTags: ["all-mountain", "freeride", "off-piste", "resort"],
+            conditionTags: ["mixed", "hardpack", "soft-snow"],
+            styleTags: ["charger", "fast", "balanced"],
+            feelTags: ["stable", "damp", "powerful"],
+            matchNotes: [
+                "A top result for stable, charger, or fast searches.",
+                "Better for assertive skiers than the lighter carbon options."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-99ti-mens-skis-2026",
+            specs: {
+                waistWidth: "99 mm",
+                profile: "All-terrain rocker",
+                construction: "Titanium all-mountain freeride build",
+                core: "Wood core",
+                idealFor: "Advanced skiers pushing speed in variable snow"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-106c",
+            slug: "k2-mindbender-106c-mens-skis-2026",
+            name: "K2 Mindbender 106C Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-106c_KS250943?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 106C Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-106c-mens-skis-2026",
+            summary: "A wider, softer freeride option that blends soft-snow support with a maneuverable personality.",
+            description: "The 106C is for skiers who want a freeride-biased ski that still feels lighter and more slash-friendly than the heavier metal builds. It is especially compelling for soft-snow resort days, sidecountry laps, and playful off-piste skiing.",
+            skillLevel: "advanced",
+            skiType: "freeride",
+            terrain: "Soft snow, chop, and freeride-focused resort terrain",
+            terrainTags: ["freeride", "off-piste", "powder", "resort"],
+            conditionTags: ["soft-snow", "powder", "mixed"],
+            styleTags: ["playful", "surfy", "freeride"],
+            feelTags: ["nimble", "energetic", "loose"],
+            matchNotes: [
+                "A strong answer for powder or playful freeride searches.",
+                "Keeps float without giving up quickness."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-106c-mens-skis-2026",
+            specs: {
+                waistWidth: "106 mm",
+                profile: "Freeride rocker",
+                construction: "Carbon freeride layup",
+                core: "Wood core",
+                idealFor: "Skiers chasing soft snow with a lighter, slashier feel"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-108ti",
+            slug: "k2-mindbender-108ti-mens-skis-2026",
+            name: "K2 Mindbender 108Ti Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-108ti_KS250947?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 108Ti Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-108ti-mens-skis-2026",
+            summary: "A wider metal-backed freeride ski for skiers who want soft-snow strength plus strong support at speed.",
+            description: "The 108Ti is the heavier-duty answer when you want freeride width and more authority through chop. It fits advanced skiers who value stability, drive, and a more planted ride in powder leftovers and variable snow.",
+            skillLevel: "advanced",
+            skiType: "freeride",
+            terrain: "Powder days, chop, and aggressive off-piste laps",
+            terrainTags: ["freeride", "powder", "off-piste", "big-mountain"],
+            conditionTags: ["powder", "soft-snow", "mixed"],
+            styleTags: ["charger", "freeride", "fast"],
+            feelTags: ["stable", "powerful", "damp"],
+            matchNotes: [
+                "A top match when the rider wants powder plus stability.",
+                "More planted and aggressive than the carbon Mindbenders."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-108ti-mens-skis-2026",
+            specs: {
+                waistWidth: "108 mm",
+                profile: "Freeride rocker",
+                construction: "Titanium freeride build",
+                core: "Wood core",
+                idealFor: "Advanced skiers who want power in soft, variable snow"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-116c",
+            slug: "k2-mindbender-116c-mens-skis-2026",
+            name: "K2 Mindbender 116C Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-116c_KS250942?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 116C Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-116c-mens-skis-2026",
+            summary: "A powder-focused Mindbender built to float, smear, and stay fun when the mountain fills in.",
+            description: "At 116 underfoot, this is the soft-snow specialist in the Mindbender group. It makes the most sense for skiers who are specifically looking for float, storm-day width, and a ski that feels happier in deeper snow than on firm morning groomers.",
+            skillLevel: "advanced",
+            skiType: "powder",
+            terrain: "Deep powder, soft chop, and storm-day freeride terrain",
+            terrainTags: ["powder", "freeride", "off-piste", "big-mountain"],
+            conditionTags: ["powder", "soft-snow"],
+            styleTags: ["surfy", "playful", "freeride"],
+            feelTags: ["loose", "floaty", "energetic"],
+            matchNotes: [
+                "A direct answer when someone types powder or float.",
+                "Best when soft snow matters more than carving."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-116c-mens-skis-2026",
+            specs: {
+                waistWidth: "116 mm",
+                profile: "Powder rocker",
+                construction: "Carbon powder build",
+                core: "Wood core",
+                idealFor: "Storm-day skiers prioritizing float and easy slashes"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-85-womens",
+            slug: "k2-mindbender-85-womens-skis-2026",
+            name: "K2 Mindbender 85 Women's Skis 2026",
+            brand: "K2",
+            image: "images/products/k2-mindbender-90c.svg",
+            imageAlt: "Illustrated fallback for K2 Mindbender 85 Women's Skis 2026",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-85-womens-skis-2026",
+            summary: "An approachable all-mountain option for riders who want easy turn entry, forgiving feedback, and confident resort progression.",
+            description: "The Mindbender 85 Women's fills in the lighter, more accessible end of K2's women's all-mountain range. It should rise when a skier wants a friendly daily driver for groomers and mixed resort snow without the extra demand of the titanium-backed Mindbenders.",
+            skillLevel: "beginner",
+            skiType: "all-mountain",
+            terrain: "Groomers, mellow mixed snow, and progression-focused resort laps",
+            terrainTags: ["groomers", "resort", "all-mountain"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["balanced", "quick"],
+            feelTags: ["forgiving", "nimble", "easy"],
+            matchNotes: [
+                "A strong answer for beginner, easy, and progression-oriented searches.",
+                "Useful when the skier wants all-mountain range without a demanding build."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-85-womens-skis-2026",
+            specs: {
+                waistWidth: "85 mm",
+                profile: "All-terrain rocker",
+                construction: "Accessible all-mountain layup",
+                core: "Wood core",
+                idealFor: "Progressing resort skiers who want intuitive all-mountain feel"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-89ti-womens",
+            slug: "k2-mindbender-89ti-womens-skis-2026",
+            name: "K2 Mindbender 89Ti Women's Skis 2026",
+            brand: "K2",
+            image: "images/products/k2-mindbender-90c.svg",
+            imageAlt: "Illustrated fallback for K2 Mindbender 89Ti Women's Skis 2026",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-89ti-womens-skis-2026",
+            summary: "A firmer-snow all-mountain option for skiers who want more edge confidence, support, and composure than the softer Mindbenders.",
+            description: "The Mindbender 89Ti Women's sits in the stronger side of the K2 women's all-mountain lineup. It makes the most sense for skiers prioritizing edge hold on piste, cleaner support through rough resort snow, and a calmer feel at speed.",
+            skillLevel: "advanced",
+            skiType: "all-mountain",
+            terrain: "Groomers, chopped-up pistes, and stronger frontside resort laps",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["carving", "charger", "fast"],
+            feelTags: ["stable", "damp", "precise"],
+            matchNotes: [
+                "A better fit when the rider asks for stable, damp, or carving-focused support.",
+                "The stronger option when the softer all-mountain skis feel too loose."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-89ti-womens-skis-2026",
+            specs: {
+                waistWidth: "89 mm",
+                profile: "All-terrain rocker",
+                construction: "Titanium-backed all-mountain build",
+                core: "Wood core",
+                idealFor: "Skiers who want stronger edge hold and a more planted frontside feel"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-mindbender-116c-womens",
+            slug: "k2-mindbender-116c-womens-skis-2026",
+            name: "K2 Mindbender 116C Women's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_mindbender-116c-w_KS250964?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Mindbender 116C Women's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/mindbender-116c-womens-skis-2026",
+            summary: "A soft-snow specialist for riders who want big float and a slash-friendly feel in deeper conditions.",
+            description: "This version keeps the same powder-first spirit as the wider men's 116C while broadening the catalog for skiers specifically looking for a modern soft-snow ride in the K2 women's line. It is a targeted recommendation for powder days, not a frontside daily driver.",
+            skillLevel: "advanced",
+            skiType: "powder",
+            terrain: "Powder laps, soft chop, and freeride storm days",
+            terrainTags: ["powder", "freeride", "off-piste"],
+            conditionTags: ["powder", "soft-snow"],
+            styleTags: ["surfy", "playful", "freeride"],
+            feelTags: ["floaty", "loose", "energetic"],
+            matchNotes: [
+                "Great for powder-focused quiz profiles.",
+                "Built for float and slashy skiing more than firm-snow carving."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/mindbender-116c-womens-skis-2026",
+            specs: {
+                waistWidth: "116 mm",
+                profile: "Powder rocker",
+                construction: "Carbon powder build",
+                core: "Wood core",
+                idealFor: "Deep-snow riders who want float and easy release"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-reckoner-92",
+            slug: "k2-reckoner-92-mens-skis-2026",
+            name: "K2 Reckoner 92 Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_reckoner-92_KS250954?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Reckoner 92 Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/reckoner-92-mens-skis-2026",
+            summary: "A playful twin-influenced option for skiers who value looseness, creativity, and all-mountain freestyle versatility.",
+            description: "The Reckoner 92 is the narrower, more everyday freestyle-friendly member of the Reckoner family. It makes sense for skiers who want a ski that feels lighter on its feet, easier to pivot, and more willing to play in the park, bumps, and side hits.",
+            skillLevel: "intermediate",
+            skiType: "freestyle",
+            terrain: "Park laps, side hits, bumps, and everyday resort snow",
+            terrainTags: ["park", "freestyle", "resort", "bumps"],
+            conditionTags: ["mixed", "all-conditions", "soft-snow"],
+            styleTags: ["playful", "freestyle", "quick"],
+            feelTags: ["nimble", "loose", "energetic"],
+            matchNotes: [
+                "A natural fit for playful, freestyle, park, or side-hit searches.",
+                "Less serious and more creative than the charger-style skis."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/reckoner-92-mens-skis-2026",
+            specs: {
+                waistWidth: "92 mm",
+                profile: "Twin-inspired all-terrain rocker",
+                construction: "Playful freestyle build",
+                core: "Wood core",
+                idealFor: "Skiers who want a fun, loose, all-mountain freestyle tool"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-reckoner-102",
+            slug: "k2-reckoner-102-mens-skis-2026",
+            name: "K2 Reckoner 102 Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_reckoner-102_KS250953?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Reckoner 102 Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/reckoner-102-mens-skis-2026",
+            summary: "A wider playful freeride ski that blends freestyle looseness with useful all-mountain soft-snow support.",
+            description: "The Reckoner 102 lands in the sweet spot between everyday resort use and soft-snow fun. It is a strong recommendation for skiers who ask for playful freeride energy rather than damp, directional power.",
+            skillLevel: "intermediate",
+            skiType: "freeride",
+            terrain: "Soft groomers, sidecountry stashes, and creative resort laps",
+            terrainTags: ["freeride", "resort", "soft-snow", "park"],
+            conditionTags: ["mixed", "soft-snow", "powder"],
+            styleTags: ["playful", "freeride", "surfy"],
+            feelTags: ["loose", "nimble", "energetic"],
+            matchNotes: [
+                "A top result for playful freeride searches.",
+                "A good bridge between park energy and soft-snow versatility."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/reckoner-102-mens-skis-2026",
+            specs: {
+                waistWidth: "102 mm",
+                profile: "Freeride twin rocker",
+                construction: "Playful freeride build",
+                core: "Wood core",
+                idealFor: "Creative skiers who want playful versatility off piste"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-reckoner-102-womens",
+            slug: "k2-reckoner-102-womens-skis-2026",
+            name: "K2 Reckoner 102 Women's Skis 2026",
+            brand: "K2",
+            image: "images/products/k2-mindbender-90c.svg",
+            imageAlt: "Illustrated fallback for K2 Reckoner 102 Women's Skis 2026",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/reckoner-102-womens-skis-2026",
+            summary: "A playful freeride ski that blends twin-tip looseness with enough width for softer snow, side hits, and creative all-mountain laps.",
+            description: "The Reckoner 102 Women's expands the catalog with a softer-snow, freestyle-influenced option in K2's women's line. It should surface when the rider wants a ski that feels more playful, pivoty, and creative than a directional charger.",
+            skillLevel: "intermediate",
+            skiType: "freeride",
+            terrain: "Soft groomers, side hits, and playful all-mountain resort laps",
+            terrainTags: ["freeride", "resort", "soft-snow", "park"],
+            conditionTags: ["mixed", "soft-snow", "powder"],
+            styleTags: ["playful", "surfy", "freeride"],
+            feelTags: ["loose", "nimble", "energetic"],
+            matchNotes: [
+                "A direct fit for playful freeride searches in the K2 women's range.",
+                "Useful when the skier wants more looseness than a Mindbender charger."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/reckoner-102-womens-skis-2026",
+            specs: {
+                waistWidth: "102 mm",
+                profile: "Freeride twin rocker",
+                construction: "Playful freeride build",
+                core: "Wood core",
+                idealFor: "Skiers who want a creative freeride ski with softer-snow versatility"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-reckoner-110",
+            slug: "k2-reckoner-110-mens-skis-2026",
+            name: "K2 Reckoner 110 Men's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_reckoner-110_KS250952?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Reckoner 110 Men's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/reckoner-110-mens-skis-2026",
+            summary: "A soft-snow-biased freeride ski with a playful personality and plenty of room to slash, pivot, and float.",
+            description: "The Reckoner 110 is a better match than the Mindbender chargers when the rider wants fun, surf, and float rather than metal-backed authority. It is built for soft resort snow, chopped leftovers, and freeride skiing that feels loose and creative.",
+            skillLevel: "advanced",
+            skiType: "powder",
+            terrain: "Powder laps, freeride terrain, and soft chopped snow",
+            terrainTags: ["powder", "freeride", "off-piste"],
+            conditionTags: ["powder", "soft-snow", "mixed"],
+            styleTags: ["surfy", "playful", "freeride"],
+            feelTags: ["floaty", "loose", "energetic"],
+            matchNotes: [
+                "A very strong powder match for riders who still want playful energy.",
+                "More slashy and loose than directional metal skis."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/reckoner-110-mens-skis-2026",
+            specs: {
+                waistWidth: "110 mm",
+                profile: "Powder-friendly twin rocker",
+                construction: "Playful freeride build",
+                core: "Wood core",
+                idealFor: "Soft-snow skiers who want float without a tank-like feel"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-reckoner-124",
+            slug: "k2-reckoner-124-unisex-skis-2026",
+            name: "K2 Reckoner 124 Unisex Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_reckoner-124_KS250951?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Reckoner 124 Unisex Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/reckoner-124-unisex-skis-2026",
+            summary: "A deep-day specialty ski built around maximum float, surf, and a fun freeride feel.",
+            description: "This is the widest ski in the catalog and should surface when the rider clearly wants powder-first recommendations. It is intentionally specialized toward deeper days, soft snow, and a loose freeride style.",
+            skillLevel: "advanced",
+            skiType: "powder",
+            terrain: "Deep snow, big storm cycles, and soft freeride terrain",
+            terrainTags: ["powder", "big-mountain", "freeride"],
+            conditionTags: ["powder", "soft-snow"],
+            styleTags: ["surfy", "playful", "freeride"],
+            feelTags: ["floaty", "loose", "slashy"],
+            matchNotes: [
+                "The clearest fit for deep powder searches.",
+                "Not the everyday pick, but outstanding when the snow is truly soft."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/reckoner-124-unisex-skis-2026",
+            specs: {
+                waistWidth: "124 mm",
+                profile: "Powder twin rocker",
+                construction: "Specialized powder freeride build",
+                core: "Wood core",
+                idealFor: "Storm-day skiers prioritizing float above all else"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-reckoner-kf",
+            slug: "k2-reckoner-kf-unisex-skis-2026",
+            name: "K2 Reckoner KF Unisex Skis 2026",
+            brand: "K2",
+            image: "images/products/k2-mindbender-90c.svg",
+            imageAlt: "Illustrated fallback for K2 Reckoner KF Unisex Skis 2026",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/reckoner-kf-unisex-skis-2026",
+            summary: "A signature-style freeride twin built for creative skiing, natural features, and soft-snow laps with a loose, expressive personality.",
+            description: "The Reckoner KF broadens the K2 side of the catalog with a more style-driven freeride option. It makes sense for skiers who care about playful movement, natural hits, and a surfier ride more than traditional damp directional power.",
+            skillLevel: "advanced",
+            skiType: "freestyle",
+            terrain: "Natural features, freeride terrain, and soft-snow resort laps",
+            terrainTags: ["freestyle", "park", "freeride", "off-piste"],
+            conditionTags: ["soft-snow", "mixed", "powder"],
+            styleTags: ["playful", "freestyle", "surfy"],
+            feelTags: ["loose", "energetic", "nimble"],
+            matchNotes: [
+                "A strong fit for skiers searching playful, surfy, or freestyle-adjacent freeride options.",
+                "Better for expressive skiing than directional high-speed carving."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/reckoner-kf-unisex-skis-2026",
+            specs: {
+                waistWidth: "See official product page",
+                profile: "Freeride twin rocker",
+                construction: "Signature freeride freestyle build",
+                core: "Wood core",
+                idealFor: "Creative skiers who want a surfy twin for natural terrain"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-blur-74-womens",
+            slug: "k2-blur-74-womens-skis-2026",
+            name: "K2 Blur 74 Women's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_blur-74-w_KS251280?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Blur 74 Women's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/blur-74-womens-skis-2026",
+            summary: "A beginner-friendly frontside ski built for easy carving, approachable control, and resort progression.",
+            description: "The Blur 74 belongs near the top whenever the rider profile points to beginner, groomers, or confidence-building resort skiing. It is a frontside-focused ski aimed at simple turn entry and a calm ride on piste.",
+            skillLevel: "beginner",
+            skiType: "frontside",
+            terrain: "Beginner groomers and smooth resort runs",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["forgiving", "easy", "nimble"],
+            matchNotes: [
+                "One of the best beginner matches in the expanded catalog.",
+                "Ideal when the rider wants something simple and confidence-building."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/blur-74-womens-skis-2026",
+            specs: {
+                waistWidth: "74 mm",
+                profile: "Frontside rocker profile",
+                construction: "Progression-focused piste build",
+                core: "Lightweight core",
+                idealFor: "Newer skiers learning to trust a frontside ski"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-blur-76-womens",
+            slug: "k2-blur-76-womens-skis-2026",
+            name: "K2 Blur 76 Women's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_blur-76-w_KS251282?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Blur 76 Women's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/blur-76-womens-skis-2026",
+            summary: "A frontside-oriented progression ski for skiers moving from beginner terrain toward more confident on-piste laps.",
+            description: "The Blur 76 is still approachable, but it sits a little farther along the progression path than the 74. It is a natural recommendation for riders who still want an easy-going groomer ski yet are starting to ask for more support and slightly broader range on resort snow.",
+            skillLevel: "beginner",
+            skiType: "frontside",
+            terrain: "On-piste resort skiing and progressing groomer laps",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions", "mixed"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["forgiving", "smooth", "easy"],
+            matchNotes: [
+                "A strong progression choice for riders outgrowing pure beginner gear.",
+                "Helpful when the user types groomers or learning."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/blur-76-womens-skis-2026",
+            specs: {
+                waistWidth: "76 mm",
+                profile: "Frontside rocker profile",
+                construction: "Resort progression build",
+                core: "Lightweight core",
+                idealFor: "Early progression skiers focused on clean frontside turns"
+            },
+            gallery: []
+        },
+        {
+            id: "k2-blur-79-womens",
+            slug: "k2-blur-79-womens-skis-2026",
+            name: "K2 Blur 79 Women's Skis 2026",
+            brand: "K2",
+            image: "https://cdn.media.amplience.net/s/k2/k2_2526_blur-79-w_KS251281?w=1200&qlt=90&fmt=auto",
+            imageAlt: "K2 Blur 79 Women's Skis 2026 from the official K2 product page",
+            imageSourceUrl: "https://k2snow.com/en-ca/p/blur-79-womens-skis-2026",
+            summary: "The broadest Blur in this set, aimed at frontside skiers who want groomer confidence with a little more all-day versatility.",
+            description: "The Blur 79 keeps the frontside focus but stretches the ride a bit farther into mixed resort use than the narrower Blur models. It is a good fit for skiers who still want frontside ease while asking for a touch more versatility and support.",
+            skillLevel: "intermediate",
+            skiType: "frontside",
+            terrain: "Frontside resort laps, groomers, and mixed on-piste conditions",
+            terrainTags: ["groomers", "frontside", "resort", "all-mountain"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["smooth", "forgiving", "stable"],
+            matchNotes: [
+                "Good when the rider wants groomer confidence without a race-ski feel.",
+                "Offers a broader frontside range than the narrower Blur options."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://k2snow.com/en-ca/p/blur-79-womens-skis-2026",
+            specs: {
+                waistWidth: "79 mm",
+                profile: "Frontside rocker profile",
+                construction: "Frontside all-day build",
+                core: "Lightweight core",
+                idealFor: "Resort skiers wanting frontside ease with a little more range"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-m7-mantra",
+            slug: "volkl-m7-mantra-skis-2026",
+            name: "Volkl M7 Mantra Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_m7-mantra_V2510112?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl M7 Mantra skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/m7-mantra-skis-2026",
+            summary: "A high-confidence all-mountain freeride ski for advanced skiers who like speed, grip, and support.",
+            description: "Volkl describes the M7 Mantra as the evolution of a legend, and the personality still points clearly toward confident, aggressive all-mountain skiing. It is a natural fit for advanced riders who want a planted feel on firmer snow and enough width for variable resort conditions.",
+            skillLevel: "advanced",
+            skiType: "freeride",
+            terrain: "Fast all-mountain laps, firm snow, and variable off-piste terrain",
+            terrainTags: ["all-mountain", "freeride", "groomers", "off-piste"],
+            conditionTags: ["hardpack", "mixed", "chalk"],
+            styleTags: ["charger", "fast", "carving"],
+            feelTags: ["stable", "powerful", "damp"],
+            matchNotes: [
+                "An excellent match for aggressive, stable, or charger-style profiles.",
+                "One of the strongest options when edge grip matters."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/m7-mantra-skis-2026",
+            specs: {
+                waistWidth: "96 mm",
+                profile: "4 Radius Drive sidecut with rocker and camber",
+                construction: "Directional all-mountain freeride build",
+                core: "Multi-layer wood core",
+                idealFor: "Advanced skiers who want stability and precision"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-peregrine-82",
+            slug: "volkl-peregrine-82-skis-2026",
+            name: "Volkl Peregrine 82 Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_peregrine-82_V2510041?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Peregrine 82 skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/peregrine-82-skis-2026",
+            summary: "A frontside-to-all-mountain ski for experienced skiers who still want high-end piste performance with some width.",
+            description: "Volkl frames the Peregrine 82 as a ski that excels on icy slopes and fresh snow alike, which makes it one of the strongest groomer-first recommendations in this catalog. It suits skiers who want carving precision but do not want to be locked into a race-only shape.",
+            skillLevel: "advanced",
+            skiType: "frontside",
+            terrain: "Firm groomers, fresh-on-piste snow, and fast resort skiing",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions", "mixed"],
+            styleTags: ["carving", "fast", "charger"],
+            feelTags: ["stable", "precise", "powerful"],
+            matchNotes: [
+                "A premium answer for groomers, carving, and frontside performance.",
+                "Best for skiers who want precision more than looseness."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/peregrine-82-skis-2026",
+            specs: {
+                waistWidth: "82 mm",
+                profile: "Frontside-focused shape with tailored carbon tips",
+                construction: "Performance piste build",
+                core: "Wood core",
+                idealFor: "Experienced skiers prioritizing edge precision and speed"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-peregrine-78",
+            slug: "volkl-peregrine-78-skis-2026",
+            name: "Volkl Peregrine 78 Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_peregrine-78_V2510043_1?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Peregrine 78 skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/peregrine-78-skis-2026",
+            summary: "A lively piste-oriented option for skiers who want comfort, agility, and quick response on groomed snow.",
+            description: "Volkl's own description of the Peregrine 78 emphasizes comfort, agility, and fun on the slopes. That makes it a useful recommendation for skiers who want a frontside carver that feels quick and enjoyable rather than brutally demanding.",
+            skillLevel: "intermediate",
+            skiType: "frontside",
+            terrain: "Groomers, frontside laps, and relaxed all-day piste skiing",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions"],
+            styleTags: ["carving", "quick", "balanced"],
+            feelTags: ["nimble", "smooth", "easy"],
+            matchNotes: [
+                "A great groomer recommendation when the rider still wants comfort.",
+                "More accessible than the more hard-charging Peregrine 82."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/peregrine-78-skis-2026",
+            specs: {
+                waistWidth: "78 mm",
+                profile: "Agile frontside shape",
+                construction: "Comfort-oriented piste build",
+                core: "Wood core",
+                idealFor: "Skiers who want quick, enjoyable frontside performance"
+            },
+            gallery: []
+        },
+        {
+            id: "rossignol-experience-78-carbon-xpress",
+            slug: "rossignol-experience-78-carbon-xpress",
+            name: "Rossignol Experience 78 Carbon Xpress",
+            brand: "Rossignol",
+            image: "images/products/rossignol-experience-86-basalt.svg",
+            imageAlt: "Illustrated fallback for Rossignol Experience 78 Carbon Xpress",
+            imageSourceUrl: "https://www.rossignol.com/us-en/mens-all-mountain-skis-experience-78-carbon--xpress--RAMFT01000.html",
+            summary: "A lighter frontside-to-all-resort ski for skiers who want easy edge engagement and clean piste confidence.",
+            description: "The Experience 78 Carbon sits on the approachable side of Rossignol's all-resort family. It makes sense for riders who want a narrower platform, quicker turn entry, and a calm resort feel that stays friendly while skills continue to grow.",
+            skillLevel: "beginner",
+            skiType: "frontside",
+            terrain: "Groomers, frontside laps, and approachable all-resort skiing",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions", "mixed"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["forgiving", "easy", "smooth"],
+            matchNotes: [
+                "A strong match for beginner-friendly groomer searches.",
+                "Useful when the rider wants Rossignol carving feel without a demanding chassis."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/mens-all-mountain-skis-experience-78-carbon--xpress--RAMFT01000.html",
+            specs: {
+                waistWidth: "78 mm",
+                profile: "Frontside rocker and camber mix",
+                construction: "Carbon-reinforced resort build with Xpress system",
+                core: "Wood core",
+                idealFor: "Beginner and intermediate skiers focused on groomed snow progression"
+            },
+            gallery: []
+        },
+        {
+            id: "rossignol-experience-w-76-xpress",
+            slug: "rossignol-experience-w-76-xpress",
+            name: "Rossignol Experience W 76 Xpress",
+            brand: "Rossignol",
+            image: "images/products/rossignol-experience-86-basalt.svg",
+            imageAlt: "Illustrated fallback for Rossignol Experience W 76 Xpress",
+            imageSourceUrl: "https://www.rossignol.com/us-en/womens-all-mountain-skis-experience-w-76-xpress-RAMFT03000.html",
+            summary: "A confidence-building frontside ski for newer riders who want intuitive turn entry and a calmer on-piste ride.",
+            description: "The Experience W 76 Xpress broadens the Rossignol side of the catalog with a true progression option. It works best when the rider wants easy steering, simple resort manners, and a ski that helps build trust on groomed runs.",
+            skillLevel: "beginner",
+            skiType: "frontside",
+            terrain: "Beginner groomers, resort laps, and smooth frontside progression",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions"],
+            styleTags: ["balanced", "carving"],
+            feelTags: ["forgiving", "easy", "nimble"],
+            matchNotes: [
+                "Useful for learning-focused Rossignol searches.",
+                "A better fit than wider all-mountain skis when simplicity matters most."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/womens-all-mountain-skis-experience-w-76-xpress-RAMFT03000.html",
+            specs: {
+                waistWidth: "76 mm",
+                profile: "Frontside progression rocker",
+                construction: "Accessible Xpress system build",
+                core: "Wood core",
+                idealFor: "Newer resort skiers prioritizing confidence and ease"
+            },
+            gallery: []
+        },
+        {
+            id: "rossignol-experience-w-80-carbon-xpress",
+            slug: "rossignol-experience-w-80-carbon-xpress",
+            name: "Rossignol Experience W 80 Carbon Xpress",
+            brand: "Rossignol",
+            image: "images/products/rossignol-experience-86-basalt.svg",
+            imageAlt: "Illustrated fallback for Rossignol Experience W 80 Carbon Xpress",
+            imageSourceUrl: "https://www.rossignol.com/us-en/womens-all-mountain-skis-experience-w-80-carbon-xpress-RAMFT02000.html",
+            summary: "A resort-friendly all-mountain ski with a groomer bias, quick steering, and a little more range than the narrowest Experience options.",
+            description: "The Experience W 80 Carbon Xpress lands in the sweet spot between easy piste performance and slightly broader mixed-snow range. It is a useful Rossignol option when the rider wants clean frontside manners without dropping into a pure carve-only tool.",
+            skillLevel: "intermediate",
+            skiType: "all-mountain",
+            terrain: "Groomers, mixed resort snow, and frontside-biased all-mountain laps",
+            terrainTags: ["groomers", "frontside", "resort", "all-mountain"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["smooth", "forgiving", "stable"],
+            matchNotes: [
+                "A strong Rossignol answer for all-mountain resort searches with a piste bias.",
+                "Brings more range than the narrowest Experience progression skis."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/womens-all-mountain-skis-experience-w-80-carbon-xpress-RAMFT02000.html",
+            specs: {
+                waistWidth: "80 mm",
+                profile: "All-resort rocker profile",
+                construction: "Carbon-assisted Xpress system build",
+                core: "Wood core",
+                idealFor: "Intermediate resort skiers wanting groomer confidence with more range"
+            },
+            gallery: []
+        },
+        {
+            id: "rossignol-forza-40d-v-ca-xpress",
+            slug: "rossignol-forza-40d-v-ca-xpress",
+            name: "Rossignol Forza 40D V-CA Xpress",
+            brand: "Rossignol",
+            image: "images/products/rossignol-experience-86-basalt.svg",
+            imageAlt: "Illustrated fallback for Rossignol Forza 40D V-CA Xpress",
+            imageSourceUrl: "https://www.rossignol.com/us-en/unisex-on-piste-skis-forza-40d-v-ca-xpress-RANPJ02000.html",
+            summary: "A frontside carving ski for skiers who want tighter turn shape, stronger edge feel, and a more technical piste personality.",
+            description: "The Forza 40D V-CA Xpress adds a more dedicated carving point of view to the Rossignol lineup. It is the right choice when the rider wants firm-snow precision, more committed edge behavior, and a less all-mountain, more on-piste-focused feel.",
+            skillLevel: "advanced",
+            skiType: "frontside",
+            terrain: "Firm groomers, frontside carving, and technical on-piste skiing",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions"],
+            styleTags: ["carving", "fast", "charger"],
+            feelTags: ["precise", "stable", "powerful"],
+            matchNotes: [
+                "A clear fit for piste, carving, and edge-grip-focused searches.",
+                "More technical and frontside-specific than the Experience family."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "USD",
+            originalUrl: "https://www.rossignol.com/us-en/unisex-on-piste-skis-forza-40d-v-ca-xpress-RANPJ02000.html",
+            specs: {
+                waistWidth: "See official product page",
+                profile: "On-piste carving profile",
+                construction: "V-CA carving chassis with Xpress system",
+                core: "Wood core",
+                idealFor: "Skiers who want Rossignol edge precision and shorter-radius carving feel"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-peregrine-80",
+            slug: "volkl-peregrine-80-skis-2026",
+            name: "Volkl Peregrine 80 Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_peregrine-80_V2510042_1?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Peregrine 80 skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/peregrine-80-skis-2026",
+            summary: "A frontside-focused ski with premium edge feel and enough width to stay composed beyond perfect corduroy.",
+            description: "The Peregrine 80 slots between narrower piste specialists and wider all-mountain options. It is a strong fit for skiers who want Volkl precision first, while keeping enough platform for mixed resort conditions later in the day.",
+            skillLevel: "advanced",
+            skiType: "frontside",
+            terrain: "Firm groomers, mixed resort snow, and fast frontside laps",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["carving", "fast", "charger"],
+            feelTags: ["stable", "precise", "smooth"],
+            matchNotes: [
+                "A strong Volkl result when the rider wants carving precision with a little extra width.",
+                "Pairs well with fast resort and frontside-heavy search intent."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/peregrine-80-skis-2026",
+            specs: {
+                waistWidth: "80 mm",
+                profile: "Frontside-oriented carve shape",
+                construction: "Performance piste build",
+                core: "Wood core",
+                idealFor: "Experienced skiers who want Volkl grip with broader resort range"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-peregrine-76",
+            slug: "volkl-peregrine-76-skis-2026",
+            name: "Volkl Peregrine 76 Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_peregrine-76_V2510022?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Peregrine 76 skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/peregrine-76-skis-2026",
+            summary: "A quicker and more approachable piste ski for skiers who want responsive frontside handling without an ultra-demanding feel.",
+            description: "The Peregrine 76 stays firmly frontside, but it reads as slightly more accessible than the stiffer, more aggressive Volkl options. It is a useful pick for skiers who want lively carving manners and clear edge feedback without going full race-inspired.",
+            skillLevel: "intermediate",
+            skiType: "frontside",
+            terrain: "Groomers, piste laps, and approachable frontside skiing",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions"],
+            styleTags: ["carving", "quick", "balanced"],
+            feelTags: ["nimble", "smooth", "precise"],
+            matchNotes: [
+                "A good Volkl option for skiers who want carving response with less intensity.",
+                "Useful for frontside searches that still need an approachable edge."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/peregrine-76-skis-2026",
+            specs: {
+                waistWidth: "76 mm",
+                profile: "Quick frontside carve profile",
+                construction: "Piste-focused resort build",
+                core: "Wood core",
+                idealFor: "Intermediate skiers who want lively Volkl frontside performance"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-peregrine-72-master",
+            slug: "volkl-peregrine-72-master-skis-2026",
+            name: "Volkl Peregrine 72 Master Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_peregrine-72-master_V2510023?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Peregrine 72 Master skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/peregrine-72-master-skis-2026",
+            summary: "A narrow, technical carving tool for skiers who want the sharpest edge set and a high-precision piste ride.",
+            description: "The Peregrine 72 Master is one of the clearest hard-snow specialists in the Volkl range. It belongs near the top when the rider wants technical carving, exact edge engagement, and firm-snow performance over broader all-mountain versatility.",
+            skillLevel: "advanced",
+            skiType: "frontside",
+            terrain: "Hardpack, firm groomers, and technical carving laps",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "ice"],
+            styleTags: ["carving", "fast", "charger"],
+            feelTags: ["precise", "powerful", "stable"],
+            matchNotes: [
+                "One of the best results for pure carving or hardpack searches.",
+                "Prioritizes edge precision over soft-snow versatility."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/peregrine-72-master-skis-2026",
+            specs: {
+                waistWidth: "72 mm",
+                profile: "Technical carving profile",
+                construction: "Master-series piste chassis",
+                core: "Wood core",
+                idealFor: "Advanced skiers chasing exact edge feel on firm snow"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-peregrine-72-black",
+            slug: "volkl-peregrine-72-black-skis-2026",
+            name: "Volkl Peregrine 72 Black Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_peregrine-72-black_V2510024?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Peregrine 72 Black skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/peregrine-72-black-skis-2026",
+            summary: "A frontside ski with a technical bias, clean turn shape, and a tighter hard-snow focus than the broader Peregrine models.",
+            description: "The Peregrine 72 Black keeps Volkl's exacting frontside identity but reads as a little less exclusive than the Master variant. It is a strong option for riders who want quick carve response and a firm-snow bias without stepping all the way into the most demanding carve-specific shape.",
+            skillLevel: "intermediate",
+            skiType: "frontside",
+            terrain: "Frontside carving, hardpack groomers, and resort piste skiing",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions"],
+            styleTags: ["carving", "quick", "balanced"],
+            feelTags: ["precise", "nimble", "smooth"],
+            matchNotes: [
+                "Useful for skiers who want Volkl carving feel without the heaviest carve bias.",
+                "A good answer for piste searches with a narrower-waist preference."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/peregrine-72-black-skis-2026",
+            specs: {
+                waistWidth: "72 mm",
+                profile: "Quick piste profile",
+                construction: "Frontside carving build",
+                core: "Wood core",
+                idealFor: "Skiers who want exact piste feel with a slightly broader user range"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-shine-78",
+            slug: "volkl-shine-78-skis-2026",
+            name: "Volkl Shine 78 Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_shine-78_V2510053_1?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Shine 78 skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/shine-78-skis-2026",
+            summary: "A smooth frontside ski that aims for comfortable resort carving with enough support to keep progressing.",
+            description: "The Shine 78 gives the Volkl lineup another piste-friendly option with a calmer all-day resort personality. It works well when the rider wants confidence on groomers and a clean turn shape without the tone of a pure expert-only carver.",
+            skillLevel: "intermediate",
+            skiType: "frontside",
+            terrain: "Groomers, resort laps, and progression-oriented piste skiing",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "mixed", "all-conditions"],
+            styleTags: ["carving", "balanced"],
+            feelTags: ["smooth", "forgiving", "stable"],
+            matchNotes: [
+                "A useful Volkl option for resort skiers prioritizing comfort with edge confidence.",
+                "A better fit than the more technical carve tools when all-day ease matters."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/shine-78-skis-2026",
+            specs: {
+                waistWidth: "78 mm",
+                profile: "Comfort-focused frontside profile",
+                construction: "Resort piste build",
+                core: "Wood core",
+                idealFor: "Intermediate skiers who want smooth groomer performance with room to progress"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-shine-sc-carbon",
+            slug: "volkl-shine-sc-carbon-skis-2026",
+            name: "Volkl Shine Sc Carbon Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_shine-sc-carbon_V2510050?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Shine Sc Carbon skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/shine-sc-carbon-skis-2026",
+            summary: "A quicker, lighter carving-focused option for skiers who want snap and precision on piste without a bulky feel.",
+            description: "The Shine SC Carbon pushes the Shine family toward a sharper frontside identity. It is a strong result when the rider wants Volkl precision, quicker edge-to-edge response, and a ski that feels more exact than the softer resort cruisers.",
+            skillLevel: "advanced",
+            skiType: "frontside",
+            terrain: "Groomers, frontside carving, and responsive on-piste laps",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "all-conditions"],
+            styleTags: ["carving", "quick", "fast"],
+            feelTags: ["precise", "energetic", "nimble"],
+            matchNotes: [
+                "A strong Volkl answer for quick edge-to-edge carving searches.",
+                "Feels sharper and more technical than the more relaxed resort-oriented options."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/shine-sc-carbon-skis-2026",
+            specs: {
+                waistWidth: "See official product page",
+                profile: "Short-radius frontside profile",
+                construction: "Carbon-assisted piste build",
+                core: "Wood core",
+                idealFor: "Skiers who want a lighter, sharper Volkl carving feel"
+            },
+            gallery: []
+        },
+        {
+            id: "volkl-racetiger-rc-black",
+            slug: "volkl-racetiger-rc-black-skis-2026",
+            name: "Volkl Racetiger Rc Black Skis 2026",
+            brand: "Volkl",
+            image: "https://cdn.media.amplience.net/s/k2skis/volkl_2526_racetiger-rc-black_V2510005?w=1200&qlt=90&fmt=auto",
+            imageAlt: "Volkl Racetiger Rc Black skis from the official Volkl product page",
+            imageSourceUrl: "https://volkl.com/en-us/p/racetiger-rc-black-skis-2026",
+            summary: "A race-inspired frontside ski for skiers who want maximum edge authority, cleaner carve arcs, and a more exact hard-snow ride.",
+            description: "The Racetiger RC Black adds another highly technical piste option to the Volkl side of the catalog. It should surface when the rider wants carving first, speed second, and all-mountain looseness a distant third.",
+            skillLevel: "advanced",
+            skiType: "frontside",
+            terrain: "Hardpack, high-speed groomers, and race-inspired resort carving",
+            terrainTags: ["groomers", "frontside", "resort"],
+            conditionTags: ["hardpack", "ice"],
+            styleTags: ["carving", "fast", "charger"],
+            feelTags: ["precise", "powerful", "stable"],
+            matchNotes: [
+                "One of the clearest frontside carving answers in the Volkl range.",
+                "Best for riders who want exact edge hold rather than playful all-mountain drift."
+            ],
+            lengths: ["See official product page for current lengths"],
+            priceText: "Check original site for current pricing",
+            currency: "CAD",
+            originalUrl: "https://volkl.com/en-us/p/racetiger-rc-black-skis-2026",
+            specs: {
+                waistWidth: "See official product page",
+                profile: "Race-inspired carving profile",
+                construction: "High-precision piste chassis",
+                core: "Wood core",
+                idealFor: "Advanced skiers who want an exact, hard-snow-first Volkl experience"
+            },
+            gallery: []
+        }
+    ];
+
+    return products.map(function (product) {
+        const normalizedBrand = String(product.brand || "").trim().toLowerCase();
+
+        return Object.assign({}, product, {
+            fallbackImage: product.fallbackImage || BRAND_FALLBACK_IMAGES[normalizedBrand] || GENERIC_FALLBACK_IMAGE,
+            gallery: Array.isArray(product.gallery) ? product.gallery.filter(Boolean) : []
+        });
+    });
+}));

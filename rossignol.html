@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllThingsSki | Rossignol Catalog</title>
+    <link rel="icon" type="image/png" href="images/Screenshot_2026-03-06_132313-removebg-preview.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="catalog-page catalog-theme-rossignol" data-page-brand="Rossignol" data-brand-editable="false">
+    <div class="top-section catalog-page-hero">
+        <div class="hero-shell">
+            <div class="hero-panel">
+                <div class="page-top-links">
+                    <a class="back-link" href="index.html#shop-by-brand">Back to homepage</a>
+                    <a class="hero-home-link" href="products.html">Browse all brands</a>
+                </div>
+                <span class="eyebrow">AllThingsSki x Rossignol</span>
+                <h1>Browse a polished Rossignol lineup built around composed resort confidence and modern all-mountain range.</h1>
+                <p>Search within Rossignol only, use the quiz to sharpen the ranking, and compare frontside favorites against newer Sender and Rallybird shapes.</p>
+
+                <div class="hero-actions" aria-label="Catalog actions">
+                    <button id="open-quiz" type="button" class="primary-action hero-action-button">Recommendation Quiz</button>
+                    <button id="open-compare" type="button" class="secondary-link hero-action-button">Compare Skis <span id="compare-count" class="action-count">0</span></button>
+                    <button id="open-saved" type="button" class="secondary-link hero-action-button">Saved Skis <span id="saved-count" class="action-count">0</span></button>
+                </div>
+
+                <div class="search-container">
+                    <label for="search-bar" class="visually-hidden">Search Rossignol skis</label>
+                    <input type="text" id="search-bar" placeholder="Search Rossignol by piste, all-mountain, feel, or model name..." class="search-input">
+                </div>
+
+                <div class="dropdowns-row">
+                    <div class="dropdown-group">
+                        <label for="dropdown1">Filter by skill</label>
+                        <select id="dropdown1" class="filter-dropdown">
+                            <option value="">All skill levels</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+                    <div class="dropdown-group">
+                        <label for="dropdown2">Filter by ski type</label>
+                        <select id="dropdown2" class="filter-dropdown">
+                            <option value="">All ski types</option>
+                            <option value="all-mountain">All-mountain</option>
+                            <option value="frontside">Frontside</option>
+                            <option value="freeride">Freeride</option>
+                            <option value="freestyle">Freestyle</option>
+                            <option value="powder">Powder</option>
+                        </select>
+                    </div>
+                    <div class="dropdown-group">
+                        <label for="dropdown3">Brand</label>
+                        <select id="dropdown3" class="filter-dropdown">
+                            <option value="Rossignol">Rossignol</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="catalog-page-note">
+                    <span class="catalog-page-note-label">Rossignol locked</span>
+                    <p>This page stays inside the Rossignol lineup, while the general catalog remains available for cross-brand searching.</p>
+                </div>
+
+                <p class="search-supporting-copy">Everything below uses the shared AllThingsSki engine, but the results remain focused entirely on Rossignol skis.</p>
+                <p id="action-feedback" class="action-feedback hidden" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+    </div>
+
+    <main class="bottom-section">
+        <div class="content-shell">
+            <div class="section-heading">
+                <span class="eyebrow eyebrow-light">Rossignol catalog results</span>
+                <h2>Compare approachable frontside carving skis with the more modern all-mountain and freeride side of Rossignol</h2>
+                <p>Search terms, quiz preferences, and filters all work together here, but only across the Rossignol lineup.</p>
+            </div>
+
+            <div id="recommendation-banner" class="recommendation-banner hidden">
+                <div>
+                    <p class="recommendation-kicker">Recommendation mode is active</p>
+                    <p id="recommendation-summary" class="recommendation-summary"></p>
+                </div>
+                <div class="recommendation-actions">
+                    <button id="adjust-quiz" type="button" class="secondary-link button-reset">Adjust quiz</button>
+                    <button id="reset-all" type="button" class="secondary-link button-reset">Clear recommendations</button>
+                </div>
+            </div>
+
+            <div class="results-toolbar">
+                <p id="results-count" class="results-count">Loading skis...</p>
+                <p id="active-filters" class="active-filters">No filters applied.</p>
+            </div>
+
+            <div id="results-grid" class="product-grid" aria-live="polite"></div>
+            <div id="results-empty" class="empty-state hidden">
+                <h3>No skis matched that search.</h3>
+                <p>Try a broader keyword, clear a filter, or reopen the recommendation quiz to widen the Rossignol lineup.</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="modal-overlay" class="overlay hidden"></div>
+
+    <section id="quiz-modal" class="modal-shell hidden" aria-hidden="true" role="dialog" aria-labelledby="quiz-heading">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div>
+                    <span class="eyebrow eyebrow-light">Recommendation quiz</span>
+                    <h2 id="quiz-heading">Tell us how you ski and we will rank the best Rossignol matches.</h2>
+                    <p id="quiz-status" class="quiz-status">Pick a few answers, then use search terms like piste, groomers, all-mountain, or playful to sharpen the Rossignol lineup even more.</p>
+                </div>
+                <button id="close-quiz" type="button" class="icon-button" aria-label="Close quiz">&times;</button>
+            </div>
+
+            <form id="ski-quiz" class="quiz-grid">
+                <div class="dropdown-group">
+                    <label for="quiz-ability">Ability level</label>
+                    <select id="quiz-ability" class="filter-dropdown">
+                        <option value="">No preference</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <div class="dropdown-group">
+                    <label for="quiz-terrain">Preferred terrain</label>
+                    <select id="quiz-terrain" class="filter-dropdown">
+                        <option value="">No preference</option>
+                        <option value="groomers">Groomers</option>
+                        <option value="frontside">Frontside</option>
+                        <option value="all-mountain">All-mountain</option>
+                        <option value="park">Park and side hits</option>
+                        <option value="off-piste">Off-piste</option>
+                        <option value="powder">Powder</option>
+                    </select>
+                </div>
+                <div class="dropdown-group">
+                    <label for="quiz-conditions">Usual conditions</label>
+                    <select id="quiz-conditions" class="filter-dropdown">
+                        <option value="">No preference</option>
+                        <option value="hardpack">Hardpack</option>
+                        <option value="mixed">Mixed resort snow</option>
+                        <option value="soft-snow">Soft snow</option>
+                        <option value="powder">Powder</option>
+                    </select>
+                </div>
+                <div class="dropdown-group">
+                    <label for="quiz-style">Skiing style</label>
+                    <select id="quiz-style" class="filter-dropdown">
+                        <option value="">No preference</option>
+                        <option value="balanced">Balanced</option>
+                        <option value="carving">Carving</option>
+                        <option value="playful">Playful</option>
+                        <option value="freestyle">Freestyle</option>
+                        <option value="charger">Fast and aggressive</option>
+                    </select>
+                </div>
+                <div class="dropdown-group">
+                    <label for="quiz-feel">Desired feel</label>
+                    <select id="quiz-feel" class="filter-dropdown">
+                        <option value="">No preference</option>
+                        <option value="forgiving">Forgiving</option>
+                        <option value="nimble">Nimble</option>
+                        <option value="smooth">Smooth</option>
+                        <option value="stable">Stable</option>
+                        <option value="floaty">Floaty</option>
+                    </select>
+                </div>
+                <div class="quiz-actions">
+                    <button type="submit" class="primary-action">Recommend skis</button>
+                    <button type="button" id="reset-quiz" class="secondary-link button-reset">Reset quiz</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <aside id="compare-panel" class="side-panel hidden" aria-hidden="true">
+        <div class="side-panel-card">
+            <div class="side-panel-header">
+                <div>
+                    <span class="eyebrow eyebrow-light">Compare skis</span>
+                    <h2>Side-by-side comparison</h2>
+                    <p>Pick up to three Rossignol skis to compare their intended rider, terrain focus, and core specs.</p>
+                </div>
+                <button type="button" class="icon-button" data-close-panel="compare" aria-label="Close compare panel">&times;</button>
+            </div>
+            <div id="compare-panel-content" class="side-panel-content"></div>
+        </div>
+    </aside>
+
+    <aside id="saved-panel" class="side-panel hidden" aria-hidden="true">
+        <div class="side-panel-card">
+            <div class="side-panel-header">
+                <div>
+                    <span class="eyebrow eyebrow-light">Saved skis</span>
+                    <h2>Your shortlist</h2>
+                    <p>Keep Rossignol favorites here, jump into detail pages, or send them into the compare panel.</p>
+                </div>
+                <button type="button" class="icon-button" data-close-panel="saved" aria-label="Close saved panel">&times;</button>
+            </div>
+            <div id="saved-panel-content" class="side-panel-content"></div>
+        </div>
+    </aside>
+
+    <script src="data/catalog-engine.js"></script>
+    <script src="data/products.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Volkl M7 Mantra</title>
+  <desc id="desc">A stylized ski product poster with mountain shapes and product text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f4ff"/>
+      <stop offset="100%" stop-color="#c2d1ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="80" fill="url(#bg)"/>
+  <circle cx="690" cy="180" r="96" fill="#ffffff" opacity="0.66"/>
+  <path d="M70 735 L265 430 L420 640 L600 320 L820 735 Z" fill="#b0bff3"/>
+  <path d="M120 760 L310 520 L420 680 L610 405 L780 760 Z" fill="#7185d6"/>
+  <rect x="130" y="120" width="130" height="34" rx="17" fill="#ffffff" opacity="0.9"/>
+  <text x="195" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#27489e">VOLKL</text>
+  <text x="130" y="255" font-family="Georgia, serif" font-size="78" font-weight="700" fill="#17324d">M7 Mantra</text>
+  <text x="130" y="332" font-family="Arial, sans-serif" font-size="28" fill="#40577c">A stronger freeride-leaning ride for advanced mountain days.</text>
+  <text x="130" y="398" font-family="Arial, sans-serif" font-size="24" fill="#40577c">96 mm waist | Stable at speed | Advanced focus</text>
+  <rect x="130" y="470" width="300" height="68" rx="34" fill="#355bc8"/>
+  <text x="280" y="514" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Dive into ski details</text>
+</svg>

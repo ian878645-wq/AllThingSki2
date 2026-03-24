@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Salomon QST 98</title>
+  <desc id="desc">A stylized ski product poster with mountain shapes and product text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f5ff"/>
+      <stop offset="100%" stop-color="#d5c3ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="80" fill="url(#bg)"/>
+  <circle cx="690" cy="180" r="94" fill="#ffffff" opacity="0.7"/>
+  <path d="M75 735 L245 470 L430 610 L600 340 L820 735 Z" fill="#cdbaf4"/>
+  <path d="M120 760 L290 540 L430 670 L610 430 L780 760 Z" fill="#8d6dd8"/>
+  <rect x="130" y="120" width="150" height="34" rx="17" fill="#ffffff" opacity="0.9"/>
+  <text x="205" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#7240c9">SALOMON</text>
+  <text x="130" y="255" font-family="Georgia, serif" font-size="82" font-weight="700" fill="#3c3361">QST 98</text>
+  <text x="130" y="330" font-family="Arial, sans-serif" font-size="28" fill="#5a4b8a">Versatile freeride energy for storm laps and everyday skiing.</text>
+  <text x="130" y="396" font-family="Arial, sans-serif" font-size="24" fill="#5a4b8a">98 mm waist | Soft-snow capable | Mixed-condition favorite</text>
+  <rect x="130" y="468" width="290" height="68" rx="34" fill="#6a46cc"/>
+  <text x="275" y="512" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">View the full product page</text>
+</svg>

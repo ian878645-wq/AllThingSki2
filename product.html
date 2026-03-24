@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllThingsSki Product</title>
+    <link rel="icon" type="image/png" href="images/Screenshot_2026-03-06_132313-removebg-preview.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="product-page">
+    <div class="top-section product-page-hero">
+        <div class="hero-shell">
+            <div class="hero-panel">
+                <div class="page-top-links">
+                    <a id="product-back-link" class="back-link" href="products.html">Back to catalog</a>
+                    <a class="hero-home-link" href="index.html">Return home</a>
+                </div>
+                <span class="eyebrow">Detailed ski view</span>
+                <h1>Compare the quick summary with deeper product details.</h1>
+                <p>Use this page to review ski personality, lengths, specs, and terrain focus before choosing whether to visit the original site.</p>
+            </div>
+        </div>
+    </div>
+
+    <main class="product-main-shell">
+        <section id="product-state" class="product-state-card">
+            <h2>Loading ski details...</h2>
+            <p>Pulling the curated product information into the detail layout.</p>
+        </section>
+
+        <p id="detail-feedback" class="action-feedback hidden" role="status" aria-live="polite"></p>
+        <section id="product-card" class="product-detail-card hidden"></section>
+
+        <section id="recommendation-context" class="detail-panel recommendation-context hidden"></section>
+
+        <section id="related-shell" class="related-shell hidden">
+            <div class="section-heading">
+                <span class="eyebrow eyebrow-light">Keep exploring</span>
+                <h2>Related skis from the curated catalog</h2>
+                <p>If this ski is close but not quite right, these similar options are worth a look next.</p>
+            </div>
+            <div id="related-products" class="product-grid"></div>
+        </section>
+    </main>
+
+    <script src="data/catalog-engine.js"></script>
+    <script src="data/products.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>

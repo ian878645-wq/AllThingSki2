@@ -1,0 +1,14 @@
+{
+  "name": "allthingsski",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A lightweight ski finder with local catalog data and API-compatible routes.",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
